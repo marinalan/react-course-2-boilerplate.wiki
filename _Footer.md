@@ -1,1 +1,1 @@
-Testing custom footer for github wiki
+Hello! Just looking how to create wiki on githib
