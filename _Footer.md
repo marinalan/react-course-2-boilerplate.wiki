@@ -1,0 +1,1 @@
+Testing custom footer for github wiki
