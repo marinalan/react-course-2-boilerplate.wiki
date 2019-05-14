@@ -1,1 +1,0 @@
-Hello! Just looking how to create wiki on githib
